@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Stylizit" width="100%">
+  <img src="assets/banner.webp" alt="Stylizit: stylized game assets for your agent" width="100%">
 </p>
 
 <p align="center">
@@ -21,6 +21,16 @@
   Stylized textures, skyboxes, foliage, 3D models, and alpha masks, straight into your agent.
 </p>
 
+<p align="center">
+  <img src="assets/flow.webp" alt="Search, preview, download" width="100%">
+</p>
+
+## Assets
+
+<p align="center">
+  <img src="assets/asset-types.webp" alt="Textures, skyboxes, foliage, 3D models, alphas" width="100%">
+</p>
+
 | **Textures** | **Skyboxes** | **Foliage** | **3D Models** | **Alphas** |
 | :---: | :---: | :---: | :---: | :---: |
 | Seamless PBR, 1K to 4K | 2K cubemaps | Opacity cutouts | FBX with LODs | PNG masks |
@@ -32,6 +42,16 @@ Ask your agent for an asset:
 > Find a mossy roof tile texture. Show me the previews, then download the 1K version.
 
 The agent searches, checks the previews, and fetches the zip.
+
+<p align="center">
+  <img src="assets/demo.webp" alt="Stylizit session in a terminal" width="820">
+</p>
+
+Every item has a preview image, so your agent can look before it downloads. Textures render on a sphere:
+
+<p align="center">
+  <img src="assets/previews.webp" alt="Stylized PBR material previews" width="460">
+</p>
 
 ## Install
 
@@ -67,3 +87,7 @@ Stylizit © 2026 Witness Visuals. Licensed under [Creative Commons Attribution 4
 Free to reuse with credit: give appropriate credit to **Witness Visuals / Stylizit**, link the license, and indicate if changes were made.
 
 Assets downloaded from freestylized.com follow the terms on their item pages.
+
+<p align="center">
+  <img src="assets/sky.webp" alt="" width="100%">
+</p>
