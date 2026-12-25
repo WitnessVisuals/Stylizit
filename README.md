@@ -1,20 +1,17 @@
 # Stylizit
 
-**Free stylized assets for your agent. Search, look, download.**
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC%20BY%204.0-blue" alt="License: CC BY 4.0"></a>
+  <a href="https://code.claude.com/docs/en/skills"><img src="https://img.shields.io/badge/Claude-Skill-D97757" alt="Claude Skill"></a>
+  <img src="https://img.shields.io/badge/dependencies-none-brightgreen" alt="dependencies: none">
+  <img src="https://img.shields.io/badge/status-active-blue" alt="status: active">
+</p>
 
-Stylizit is an agent skill for [freestylized.com](https://freestylized.com). It searches the library, shows preview images, and downloads what your agent picks.
+**Free stylized game assets for your agent. Search, look, download.**
 
-Textures. Skyboxes. Foliage. 3D models. Alpha masks.
+Stylizit is an agent skill for [freestylized.com](https://freestylized.com). It searches the library, shows preview images, and downloads what your agent picks. Textures, skyboxes, foliage, 3D models, and alpha masks.
 
 Works with **Claude Code**, **Codex**, **OpenCode**, and **Antigravity**.
-
-## What it knows
-
-- The WordPress REST API: keyword search, category and tag filters, paging.
-- Preview image URLs for every item. Look first, then download.
-- Download links: direct zip patterns for textures (1K / 2K / 4K), skyboxes, foliage, and alphas. Google Drive for 3D models.
-- Zip contents: PBR maps, cubemap faces, opacity masks, LODs.
-- What is free and what is Patreon only.
 
 ## Install
 
