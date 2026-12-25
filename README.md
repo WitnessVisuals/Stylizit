@@ -3,8 +3,6 @@
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC%20BY%204.0-blue" alt="License: CC BY 4.0"></a>
   <a href="freestylized/SKILL.md"><img src="https://img.shields.io/badge/Agent-Skill-D97757" alt="Agent Skill"></a>
-  <img src="https://img.shields.io/badge/dependencies-none-brightgreen" alt="dependencies: none">
-  <img src="https://img.shields.io/badge/status-active-blue" alt="status: active">
 </p>
 
 <p align="center">
@@ -12,12 +10,6 @@
   <a href="https://developers.openai.com/codex"><img src="https://img.shields.io/badge/Codex-10A37F?logo=gnometerminal&logoColor=white" alt="Codex"></a>
   <a href="https://opencode.ai"><img src="https://img.shields.io/badge/OpenCode-3B82F6?logo=opencode&logoColor=white" alt="OpenCode"></a>
   <a href="https://antigravity.google"><img src="https://img.shields.io/badge/Antigravity-4285F4?logo=google&logoColor=white" alt="Antigravity"></a>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/auth-none-brightgreen" alt="auth: none">
-  <img src="https://img.shields.io/badge/previews-every%20item-brightgreen" alt="previews: every item">
-  <img src="https://img.shields.io/badge/api-WordPress%20REST-blue" alt="api: WordPress REST">
 </p>
 
 **Free stylized game assets for your agent. Search, look, download.**
