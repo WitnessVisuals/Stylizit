@@ -1,4 +1,6 @@
-# Stylizit
+<p align="center">
+  <img src="assets/banner.svg" alt="Stylizit" width="100%">
+</p>
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC%20BY%204.0-blue" alt="License: CC BY 4.0"></a>
@@ -12,15 +14,20 @@
   <a href="https://antigravity.google"><img src="https://img.shields.io/badge/Antigravity-4285F4?logo=google&logoColor=white" alt="Antigravity"></a>
 </p>
 
-**Free stylized game assets for your agent. Search, look, download.**
+<h3 align="center">Search → Preview → Download</h3>
 
-Stylizit is an agent skill for [freestylized.com](https://freestylized.com). It searches the library, shows preview images, and downloads what your agent picks. Textures, skyboxes, foliage, 3D models, and alpha masks.
+<p align="center">
+  Stylizit is an agent skill for <a href="https://freestylized.com">freestylized.com</a>.<br>
+  Stylized textures, skyboxes, foliage, 3D models, and alpha masks, straight into your agent.
+</p>
 
-Works with **Claude Code**, **Codex**, **OpenCode**, and **Antigravity**.
+| **Textures** | **Skyboxes** | **Foliage** | **3D Models** | **Alphas** |
+| :---: | :---: | :---: | :---: | :---: |
+| Seamless PBR, 1K to 4K | 2K cubemaps | Opacity cutouts | FBX with LODs | PNG masks |
 
 ## Use it
 
-Ask for what you need:
+Ask your agent for an asset:
 
 > Find a mossy roof tile texture. Show me the previews, then download the 1K version.
 
