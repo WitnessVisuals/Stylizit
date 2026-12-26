@@ -27,10 +27,6 @@
 
 ## Assets
 
-<p align="center">
-  <img src="assets/asset-types.webp" alt="Textures, skyboxes, foliage, 3D models, alphas" width="100%">
-</p>
-
 | <img src="assets/icons/textures.webp" alt="Textures" width="56"><br>**Textures** | <img src="assets/icons/skyboxes.webp" alt="Skyboxes" width="56"><br>**Skyboxes** | <img src="assets/icons/foliage.webp" alt="Foliage" width="56"><br>**Foliage** | <img src="assets/icons/3d-models.webp" alt="3D Models" width="56"><br>**3D Models** | <img src="assets/icons/alphas.webp" alt="Alphas" width="56"><br>**Alphas** |
 | :---: | :---: | :---: | :---: | :---: |
 | Seamless PBR, 1K to 4K | 2K cubemaps | Opacity cutouts | FBX with LODs | PNG masks |
@@ -51,10 +47,6 @@ Every item has a preview image, so your agent can look before it downloads. Text
 
 <p align="center">
   <img src="assets/previews.webp" alt="Stylized PBR material previews" width="460">
-</p>
-
-<p align="center">
-  <img src="assets/mosaic.webp" alt="Stylized tile pattern" width="100%">
 </p>
 
 ## Install
