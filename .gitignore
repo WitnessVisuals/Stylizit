@@ -9,3 +9,8 @@ Thumbs.db
 # Local scratch
 *.tmp
 *.log
+
+# Local secrets (never commit)
+3dtexel-key.txt
+.env
+.env.*
